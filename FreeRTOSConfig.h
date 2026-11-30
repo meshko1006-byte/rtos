@@ -62,6 +62,7 @@
 #define configUSE_TASK_NOTIFICATIONS			1
 #define configTASK_NOTIFICATION_ARRAY_ENTRIES		5
 #define configSUPPORT_STATIC_ALLOCATION			1
+#define configNUM_THREAD_LOCAL_STORAGE_POINTERS 2
 #define configINITIAL_TICK_COUNT				( ( TickType_t ) 0 ) /* For test. */
 #define configSTREAM_BUFFER_TRIGGER_LEVEL_TEST_MARGIN 1 /* As there are a lot of tasks running. */
 
