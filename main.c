@@ -493,7 +493,7 @@ static uint32_t prvKeyboardInterruptHandler( void )
         default:
             #if ( mainCREATE_SIMPLE_BLINKY_DEMO_ONLY == 1 )
                 /* Call the keyboard interrupt handler for the blinky demo. */
-                vBlinkyKeyboardInterruptHandler( xKeyPressed );
+              //BlinkyKeyboardInterruptHandler( xKeyPressed );
             #endif
             break;
     }
